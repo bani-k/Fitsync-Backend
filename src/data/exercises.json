@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Bodyweight Squat",
+    "category": "Lower Body",
+    "effort_level": "moderate",
+    "description": "A basic squat using bodyweight.",
+    "general_areas": [
+      "quadriceps",
+      "glutes"
+    ],
+    "max_reps_per_session": 12
+  },
+  {
+    "name": "Push-Up",
+    "category": "Upper Body",
+    "effort_level": "moderate",
+    "description": "A bodyweight horizontal pushing exercise.",
+    "general_areas": [
+      "chest",
+      "triceps",
+      "shoulders"
+    ],
+    "max_reps_per_session": 12
+  },
+  {
+    "name": "Plank",
+    "category": "Core",
+    "effort_level": "moderate",
+    "description": "A static core stability exercise.",
+    "general_areas": [
+      "core"
+    ],
+    "max_reps_per_session": 60
+  },
+  {
+    "name": "Jumping Jacks",
+    "category": "Cardio",
+    "effort_level": "intense",
+    "description": "A full-body cardio movement.",
+    "general_areas": [
+      "shoulders",
+      "calves"
+    ],
+    "max_reps_per_session": 12
+  },
+  {
+    "name": "Glute Bridge",
+    "category": "Lower Body",
+    "effort_level": "moderate",
+    "description": "A hip-extension exercise performed on the floor.",
+    "general_areas": [
+      "glutes",
+      "hamstrings"
+    ],
+    "max_reps_per_session": 12
+  },
+  {
+    "name": "Bird Dog",
+    "category": "Core",
+    "effort_level": "light",
+    "description": "A controlled core and balance exercise.",
+    "general_areas": [
+      "core",
+      "back"
+    ],
+    "max_reps_per_session": 12
+  }
+]

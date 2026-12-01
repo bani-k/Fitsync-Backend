@@ -1,0 +1,835 @@
+{
+  "version": "2.0",
+  "total_exercises": 206,
+  "categories_included": [
+    "Injury Override Strength & Mobility (Upper, Lower, Spine)",
+    "Tier 1-5 Upper & Lower Strength Patterns",
+    "Tier 1-5 Equipment-Free Multi-Activity Endurance Circuits"
+  ],
+  "exercises": [
+    {
+      "name": "Bird-Dog",
+      "how_to_do": "Start on all fours with wrists under shoulders and knees under hips. Brace your core and simultaneously extend your right arm forward and left leg straight back until parallel to the floor. Pause for 2 seconds without arching your lower back, return to start, and switch sides."
+    },
+    {
+      "name": "Bird-Dog (Forearms on Bench)",
+      "how_to_do": "Place your forearms on a sturdy bench with knees on the floor directly under your hips. Engage your core to keep your spine neutral, then extend one leg straight back while keeping your hips level. Hold briefly, return, and alternate legs to avoid wrist pressure."
+    },
+    {
+      "name": "Dead Bug",
+      "how_to_do": "Lie flat on your back with arms extended toward the ceiling and knees bent at 90 degrees over your hips. Press your lower back firmly into the floor, then slowly lower your right arm overhead and straighten your left leg just above the ground. Return to start and switch sides."
+    },
+    {
+      "name": "Dead Bug with Band",
+      "how_to_do": "Anchor a resistance band behind you, lie on your back in a dead bug position, and hold the band with straight arms above your chest to create tension. Keep your lower back pressed into the floor while alternating extending one leg at a time toward the ground."
+    },
+    {
+      "name": "Glute Bridge Hold",
+      "how_to_do": "Lie on your back with knees bent, feet flat on the floor hip-width apart, and arms at your sides. Drive through your heels to lift your hips until your body forms a straight line from shoulders to knees. Squeeze your glutes hard and hold the top position for the prescribed time."
+    },
+    {
+      "name": "Glute Bridge",
+      "how_to_do": "Lie on your back with knees bent and feet flat on the floor hip-width apart. Push through your heels to raise your hips toward the ceiling, squeezing your glutes at the top without hyperextending your lower back, then lower slowly with control."
+    },
+    {
+      "name": "Single-Leg Glute Bridge",
+      "how_to_do": "Lie on your back with one knee bent and foot flat, and the other leg extended straight or tucked toward your chest. Drive through the planted heel to lift your hips until level, pause at the top, and lower slowly before switching sides."
+    },
+    {
+      "name": "Banded Glute Bridge",
+      "how_to_do": "Place a mini resistance band just above your knees and lie on your back with feet hip-width apart. Press your knees outward against the band as you drive through your heels to lift your hips, squeezing your glutes at the top before lowering."
+    },
+    {
+      "name": "Safety-Bar Squat",
+      "how_to_do": "Position a safety squat bar across your upper back and hold the front handles comfortably without shoulder strain. Brace your core, sit your hips back and down until thighs are parallel to the floor, and drive up through your mid-foot."
+    },
+    {
+      "name": "Belt Squat",
+      "how_to_do": "Attach a dipping belt around your hips and clip it to the belt squat machine or low pulley. Stand shoulder-width apart, keep your torso upright with zero spinal load, squat down until thighs are parallel, and press back up through your heels."
+    },
+    {
+      "name": "Leg Press",
+      "how_to_do": "Sit in the leg press sled with your lower back and hips pressed flat against the pad and feet shoulder-width apart on the platform. Release the safeties, lower the platform until knees reach roughly 90 degrees without letting your lower back curl off the pad, and press back up."
+    },
+    {
+      "name": "Single-Leg Leg Press",
+      "how_to_do": "Sit securely in the leg press machine with one foot planted in the middle of the sled and the other resting safely on the floor. Lower the sled with control to a 90-degree knee bend while keeping your hips square, then press back up."
+    },
+    {
+      "name": "Bodyweight Squat",
+      "how_to_do": "Stand with feet slightly wider than shoulder-width apart and toes pointed slightly out. Keep your chest up and core braced as you push your hips back and bend your knees to lower into a squat, then drive through your heels to stand."
+    },
+    {
+      "name": "Goblet Squat",
+      "how_to_do": "Hold a dumbbell or kettlebell vertically against your chest with both hands and elbows tucked down. Stand shoulder-width apart, squat down between your knees while keeping your torso upright, and stand back up forcefully."
+    },
+    {
+      "name": "Heavy Goblet Squat",
+      "how_to_do": "Clean a heavy dumbbell or kettlebell to your chest, brace your abs hard, and keep your elbows tucked tight. Descend slowly into a deep squat with knees tracking over toes, pause briefly at the bottom, and drive back to standing."
+    },
+    {
+      "name": "Goblet Heel-Elevated Squat",
+      "how_to_do": "Place your heels on small weight plates or a slant board while holding a dumbbell at your chest. Keep your torso upright and descend deep so your knees travel forward over your toes to maximize quad engagement, then press back up."
+    },
+    {
+      "name": "Machine Hip Thrust",
+      "how_to_do": "Position your upper back against the pad of a hip thrust machine and fasten the lap belt securely across your pelvis. Plant your feet shoulder-width apart, drive your hips upward until fully extended with chin tucked, and lower under control."
+    },
+    {
+      "name": "Back Hyperextension",
+      "how_to_do": "Adjust the hyperextension bench pad just below your hip bones and lock your ankles in place. Cross your arms over your chest, hinge forward at the hips with a flat back, then squeeze your glutes and hamstrings to raise your torso back to a straight line."
+    },
+    {
+      "name": "Weighted Back Extension",
+      "how_to_do": "Hold a weight plate or dumbbell against your chest on a 45-degree back extension bench. Hinge down at the hips while maintaining a neutral spine, then contract your glutes and hamstrings to lift back to neutral without over-arching."
+    },
+    {
+      "name": "Seated Leg Curl",
+      "how_to_do": "Adjust the backrest and thigh pad of the seated leg curl machine so your knees align with the machine's pivot point. Drive your heels downward and back toward the seat, pause in full contraction, and return slowly."
+    },
+    {
+      "name": "Lying Leg Curl",
+      "how_to_do": "Lie face down on the leg curl bench with the roller pad resting just above your heels and knees aligned with the pivot. Curl your heels toward your glutes while keeping your hips pressed into the pad, then lower with control."
+    },
+    {
+      "name": "Leg Extension Machine",
+      "how_to_do": "Sit upright with your back against the pad and the lower roller resting across your shins just above the ankles. Extend your knees smoothly until your legs are straight, squeeze your quads at the top, and lower slowly."
+    },
+    {
+      "name": "Standing Calf Raise",
+      "how_to_do": "Stand on the edge of a step or calf raise machine with the balls of your feet supported and heels hanging free. Lower your heels into a full stretch, then press up onto your tiptoes as high as possible and pause."
+    },
+    {
+      "name": "Single-Leg Calf Raise",
+      "how_to_do": "Stand on one foot on an elevated step while holding a wall or rack for balance. Lower your heel below step level for a deep calf stretch, then rise fully onto the ball of your foot and lower slowly."
+    },
+    {
+      "name": "Seated Calf Raise",
+      "how_to_do": "Sit in a seated calf raise machine with the pads resting over your lower thighs and balls of your feet on the footplate. Lower your heels deeply, then press upward through your toes to contract the soleus muscle."
+    },
+    {
+      "name": "Leg Press Calf Raise",
+      "how_to_do": "Place only the balls of your feet at the bottom edge of a leg press platform with knees nearly straight (not locked). Allow your ankles to flex toward you for a stretch, then push through your toes to extend your ankles."
+    },
+    {
+      "name": "Donkey Calf Raise",
+      "how_to_do": "Hinge forward at the hips with forearms resting on a support and the balls of your feet on an elevated block. Lower your heels fully, then drive up onto your tiptoes with straight knees."
+    },
+    {
+      "name": "Unilateral Cable Row",
+      "how_to_do": "Sit or stand facing a cable pulley at chest height and grab the handle with one hand. Pull the handle toward your lower ribs while keeping your torso square and shoulder blade retracted, then extend forward slowly."
+    },
+    {
+      "name": "Unilateral Cable Chest Press",
+      "how_to_do": "Stand facing away from a cable machine in a staggered stance with one handle held at chest height. Press the handle straight forward while bracing your core to prevent torso rotation, then return slowly."
+    },
+    {
+      "name": "Seated Pallof Press",
+      "how_to_do": "Sit tall on a bench sideways to a cable pulley or anchored band, holding the handle with both hands at the center of your chest. Press your arms straight out in front of you, resisting the rotational pull for 2 seconds, and bring hands back to your chest."
+    },
+    {
+      "name": "Pallof Press",
+      "how_to_do": "Stand perpendicular to a cable stack or resistance band set at chest height with knees slightly bent. Hold the handle at your sternum, press straight forward until arms are fully locked out without letting your torso twist, and return."
+    },
+    {
+      "name": "Supine Floor Crunch",
+      "how_to_do": "Lie on your back with knees bent, feet flat, and fingertips lightly behind your ears. Exhale and curl your upper spine off the floor by contracting your abs while keeping your neck relaxed, then lower slowly."
+    },
+    {
+      "name": "Seated Band External Rotation",
+      "how_to_do": "Sit upright holding a resistance band with both hands, elbows bent at 90 degrees and pinned to your ribs. Rotate your forearms outward away from each other while squeezing your shoulder blades gently, then return slowly."
+    },
+    {
+      "name": "Flat Dumbbell Bench Press",
+      "how_to_do": "Lie flat on a bench holding a dumbbell in each hand above your chest with palms facing forward. Lower the dumbbells slowly to the sides of your mid-chest with elbows at a 45-degree angle, then press back up."
+    },
+    {
+      "name": "Incline Dumbbell Bench Press",
+      "how_to_do": "Set an adjustable bench to a 30–45 degree incline and lie back with dumbbells held above your upper chest. Lower the weights with control until elbows dip slightly below bench level, then press them back together at the top."
+    },
+    {
+      "name": "Seated Machine Chest Press",
+      "how_to_do": "Adjust the seat so the handles align with your mid-chest and keep your back firmly against the pad. Push the handles forward until your arms are extended without locking elbows, then return slowly."
+    },
+    {
+      "name": "Seated Dumbbell Overhead Press",
+      "how_to_do": "Sit on a bench with back support holding dumbbells at shoulder height with palms facing forward. Brace your core and press the weights straight overhead until arms are extended, then lower back to ear level."
+    },
+    {
+      "name": "Standing Dumbbell Overhead Press",
+      "how_to_do": "Stand hip-width apart with glutes and abs tight, holding dumbbells at shoulder level. Press both weights directly overhead without leaning your lower back, then lower slowly to the starting position."
+    },
+    {
+      "name": "Chest-Supported Row",
+      "how_to_do": "Lie chest-down on an incline bench or chest-supported row machine with feet planted securely. Pull the weights or handles toward your hips while driving your elbows back and squeezing your shoulder blades together, then lower slowly."
+    },
+    {
+      "name": "Lat Pulldown",
+      "how_to_do": "Sit at a lat pulldown station with thighs locked under the pad and grip the bar slightly wider than shoulder-width. Pull the bar down to your upper chest while keeping your torso tall and driving elbows down, then return with control."
+    },
+    {
+      "name": "Neutral-Grip Lat Pulldown",
+      "how_to_do": "Attach a parallel-grip handle to the lat pulldown cable, sit securely under the thigh pad, and pull the handle down to your sternum while keeping your elbows tucked close to your sides."
+    },
+    {
+      "name": "Close-Grip Lat Pulldown",
+      "how_to_do": "Use a narrow V-bar or shoulder-width underhand grip on the pulldown machine. Pull the attachment down toward your upper chest while lifting your sternum slightly and squeezing your lower lats."
+    },
+    {
+      "name": "Single-Arm Cable Pulldown",
+      "how_to_do": "Kneel or sit beneath a high cable pulley holding a single handle with one hand. Pull your elbow down toward your hip while rotating your palm inward at the bottom, then reach fully overhead for a lat stretch."
+    },
+    {
+      "name": "Seated Cable Row",
+      "how_to_do": "Sit upright at a low cable row station with knees slightly bent and torso tall. Pull the handle toward your stomach while keeping shoulders down and squeezing your mid-back, then extend your arms forward without rounding your spine."
+    },
+    {
+      "name": "Seated Dumbbell Lateral Raise",
+      "how_to_do": "Sit upright on the edge of a bench holding dumbbells at your sides with a slight bend in your elbows. Raise your arms out to the sides until parallel to the floor, pause briefly, and lower slowly."
+    },
+    {
+      "name": "Dumbbell Lateral Raise",
+      "how_to_do": "Stand tall with dumbbells at your sides and elbows slightly bent. Lift the weights out to your sides to shoulder height, leading slightly with your pinky fingers, then lower under control."
+    },
+    {
+      "name": "Cable Lateral Raise",
+      "how_to_do": "Stand sideways to a low cable pulley and hold the handle across your body with your outside hand. Sweep your arm out to the side up to shoulder height against constant cable tension, then lower slowly."
+    },
+    {
+      "name": "Machine Lateral Raise",
+      "how_to_do": "Sit in the lateral raise machine with elbows resting against the pads and handles gripped lightly. Raise your elbows outward to shoulder height, pause at the top, and return slowly."
+    },
+    {
+      "name": "Cable Face Pull",
+      "how_to_do": "Set a rope attachment at upper-chest or eye height and hold both ends with thumbs pointing back. Pull the center of the rope toward your forehead while flaring your elbows high and externally rotating your shoulders."
+    },
+    {
+      "name": "Assisted Pull-Up",
+      "how_to_do": "Kneel or stand on the platform of an assisted pull-up machine (or loop a heavy resistance band under your feet) with hands wider than shoulder-width. Pull your chin over the bar by driving your elbows down, then lower fully."
+    },
+    {
+      "name": "Seated Bicep Curl",
+      "how_to_do": "Sit upright on a bench holding dumbbells at your sides with palms facing forward. Keep your upper arms pinned to your torso as you curl the weights up toward your shoulders, squeeze, and lower slowly."
+    },
+    {
+      "name": "Dumbbell Bicep Curl",
+      "how_to_do": "Stand tall with dumbbells at your sides and palms forward. Curl both weights up without swinging your torso, squeeze your biceps at the top, and lower under control."
+    },
+    {
+      "name": "Cable Tricep Pushdown",
+      "how_to_do": "Stand facing a high cable pulley with a rope or straight bar, elbows tucked tight to your sides. Press the attachment down until your arms are fully extended, pause at the bottom, and return to 90 degrees."
+    },
+    {
+      "name": "Overhead Tricep Extension",
+      "how_to_do": "Hold a dumbbell or cable rope overhead with elbows bent and pointing toward the ceiling. Extend your forearms upward until your arms are straight without flaring your elbows out, then lower behind your head."
+    },
+    {
+      "name": "Side Plank",
+      "how_to_do": "Lie on your side with your elbow directly beneath your shoulder and feet stacked (or knees bent for an easier regression). Lift your hips so your body forms a straight line from head to ankles and hold firmly."
+    },
+    {
+      "name": "Split Squat",
+      "how_to_do": "Stand in a staggered split stance with one foot forward and one foot back. Lower your back knee straight toward the floor while keeping your front shin vertical and torso upright, then push through your front foot to stand."
+    },
+    {
+      "name": "Assisted Split Squat",
+      "how_to_do": "Take a split stance next to a sturdy rail, wall, or TRX strap for light balance support. Lower your back knee toward the floor with control, then press through your front heel to rise back up."
+    },
+    {
+      "name": "Seal Row",
+      "how_to_do": "Lie face down on an elevated flat bench with a barbell or dumbbells resting directly underneath. Pull the weight upward until it touches the underside of the bench while keeping your chest flat, then lower fully."
+    },
+    {
+      "name": "Push-Up",
+      "how_to_do": "Place your hands slightly wider than shoulder-width on the floor and extend your legs into a rigid plank. Lower your chest until it hovers just above the ground with elbows at 45 degrees, then push back up to full lockout."
+    },
+    {
+      "name": "Incline Push-Up",
+      "how_to_do": "Place your hands shoulder-width apart on an elevated bench, box, or countertop with your body in a straight plank line. Lower your chest to the edge of the surface, then press back up."
+    },
+    {
+      "name": "Wall Push-Up",
+      "how_to_do": "Stand arm's length from a wall and place your palms flat against it at shoulder height. Bend your elbows to bring your chest toward the wall while keeping your body straight, then press back to the start."
+    },
+    {
+      "name": "Kneeling Push-Up",
+      "how_to_do": "Assume a plank position with your knees resting on a padded mat and hips extended forward. Lower your chest toward the floor with elbows tucked at 45 degrees, then press back up."
+    },
+    {
+      "name": "Weighted Push-Up",
+      "how_to_do": "Have a partner place a weight plate securely on your upper back or wear a weighted vest. Maintain a rigid hollow-body plank as you lower your chest to the floor and press explosively back up."
+    },
+    {
+      "name": "Plyometric Push-Up",
+      "how_to_do": "Start in a standard push-up position, lower your chest quickly to the floor, and push upward with enough explosive force that your hands leave the ground briefly. Land softly with slightly bent elbows."
+    },
+    {
+      "name": "Wall Angels",
+      "how_to_do": "Stand with your heels, glutes, upper back, and head pressed flat against a wall. Raise your arms into a goalpost position against the wall and slowly slide your wrists overhead and back down without letting your lower back arch."
+    },
+    {
+      "name": "Cat-Cow Stretch",
+      "how_to_do": "Start on hands and knees with wrists under shoulders and knees under hips. Inhale as you drop your belly and lift your chest and tailbone (Cow), then exhale as you round your upper back toward the ceiling and tuck your chin (Cat)."
+    },
+    {
+      "name": "Scapular Push-Ups",
+      "how_to_do": "Hold a straight-arm plank position with hands under shoulders. Without bending your elbows, pinch your shoulder blades together to lower your chest slightly, then push the floor away to spread your shoulder blades apart."
+    },
+    {
+      "name": "Seated Resistance Band Row",
+      "how_to_do": "Sit on the floor or a chair with legs extended, looping a resistance band securely around your feet. Sit tall and pull the band handles toward your waist while squeezing your shoulder blades together, then return slowly."
+    },
+    {
+      "name": "Inverted Row",
+      "how_to_do": "Set a barbell in a rack at waist-to-chest height and hang underneath it with an overhand grip and straight body. Pull your chest up to touch the bar while keeping your glutes and core tight, then lower with control."
+    },
+    {
+      "name": "Dumbbell Front Raise",
+      "how_to_do": "Stand tall holding dumbbells in front of your thighs with palms facing down. Raise one or both arms straight forward to shoulder height without swinging your torso, then lower slowly."
+    },
+    {
+      "name": "Band Pull-Apart",
+      "how_to_do": "Hold a resistance band at shoulder height with straight arms and hands shoulder-width apart. Pull the band apart by squeezing your shoulder blades together until the band touches your chest, then return slowly."
+    },
+    {
+      "name": "Rear Delt Machine Fly",
+      "how_to_do": "Sit facing the pad of a reverse pec-deck machine with handles set at shoulder height. Sweep your arms backward in a wide arc with slightly bent elbows until aligned with your torso, then return slowly."
+    },
+    {
+      "name": "Seated Knee Extensions",
+      "how_to_do": "Sit upright in a chair with feet flat on the floor. Straighten one knee fully until your leg is horizontal, hold and squeeze your thigh muscle for 2 seconds, lower slowly, and alternate legs."
+    },
+    {
+      "name": "Standing Hip Circles",
+      "how_to_do": "Stand next to a wall for support, lift one knee to hip height, and slowly draw large controlled circles with your knee to open the hip joint. Complete reps in both directions before switching legs."
+    },
+    {
+      "name": "Sit-to-Stand (Box Squat)",
+      "how_to_do": "Stand in front of a chair or box with feet shoulder-width apart. Hinge your hips back and lower yourself gently until seated on the box without plopping down, pause briefly, and stand back up through your heels."
+    },
+    {
+      "name": "Hip Hinge with Dowel",
+      "how_to_do": "Hold a broomstick or PVC pipe vertically along your spine touching the back of your head, upper back, and tailbone. With soft knees, push your hips straight back until your torso is angled forward while keeping all three contact points."
+    },
+    {
+      "name": "Stability Ball Hamstring Curl",
+      "how_to_do": "Lie on your back with your heels resting on top of a stability ball and hips lifted into a bridge. Pull the ball toward your glutes by bending your knees while keeping hips high, then roll it back out."
+    },
+    {
+      "name": "Low Step-Up",
+      "how_to_do": "Stand facing a low step or aerobic riser (4–8 inches high). Place your entire right foot onto the step, drive through your heel to stand tall without pushing off your back foot, and step down slowly."
+    },
+    {
+      "name": "High Step-Up",
+      "how_to_do": "Place one foot on a knee-high box or bench. Lean slightly forward and press exclusively through the elevated heel to stand all the way up, then lower your trailing foot back to the floor with control."
+    },
+    {
+      "name": "Wall Sit",
+      "how_to_do": "Lean your back flat against a wall and slide down until your hips and knees are both bent at 90-degree angles. Keep your core tight and press through your whole foot while holding the position."
+    },
+    {
+      "name": "Clamshells",
+      "how_to_do": "Lie on your side with hips and knees bent at 45 degrees and heels stacked together. Keeping your feet touching and pelvis still, rotate your top knee upward toward the ceiling, pause, and lower slowly."
+    },
+    {
+      "name": "Standing Kickbacks",
+      "how_to_do": "Stand facing a wall or counter for balance with a slight bend in your standing knee. Extend your working leg straight backward by squeezing your glute without arching your lower back, then return."
+    },
+    {
+      "name": "Plank with Shoulder Taps",
+      "how_to_do": "Start in a high push-up plank with feet wider than hip-width for stability. Brace your abs so your hips do not sway, lift one hand to tap the opposite shoulder, place it down, and alternate sides."
+    },
+    {
+      "name": "Forearm Plank",
+      "how_to_do": "Support your body on your forearms and toes with elbows directly beneath your shoulders. Tuck your pelvis slightly, squeeze your glutes and quads, and hold a straight line from head to heels."
+    },
+    {
+      "name": "Forearm Plank with Reach",
+      "how_to_do": "Hold a strong forearm plank with feet set wide. Reach one arm straight forward in front of you without letting your hips twist or sag, return the forearm to the floor, and alternate arms."
+    },
+    {
+      "name": "One-Arm Dumbbell Row",
+      "how_to_do": "Place one knee and hand on a flat bench with your opposite foot planted on the floor and back flat. Pull a dumbbell from arm's length up toward your hip pocket, squeeze your lat, and lower slowly."
+    },
+    {
+      "name": "Resistance Band Pulldown",
+      "how_to_do": "Anchor a resistance band above a doorway or high rack, kneel or sit facing it, and grab both ends. Pull your elbows down toward your ribs while squeezing your shoulder blades down and back."
+    },
+    {
+      "name": "Hammer Curls",
+      "how_to_do": "Stand holding dumbbells at your sides with palms facing inward toward your body (neutral grip). Curl the weights up toward your shoulders while keeping wrists neutral, then lower slowly."
+    },
+    {
+      "name": "Bent-Over Rear Delt Fly",
+      "how_to_do": "Hinge forward at the hips until your torso is nearly parallel to the floor with dumbbells hanging below your chest. Raise both arms out to the sides with slightly bent elbows, squeezing the backs of your shoulders."
+    },
+    {
+      "name": "Bodyweight Good Mornings",
+      "how_to_do": "Stand hip-width apart with fingertips behind your ears and knees slightly bent. Push your hips straight backward until you feel a deep hamstring stretch with a flat back, then snap your hips forward to stand."
+    },
+    {
+      "name": "Reverse Crunch",
+      "how_to_do": "Lie on your back with knees bent at 90 degrees and hands at your sides. Contract your lower abs to curl your hips and tailbone slightly off the floor toward your ribs, then lower slowly without swinging."
+    },
+    {
+      "name": "Dumbbell Romanian Deadlift (RDL)",
+      "how_to_do": "Stand holding dumbbells in front of your thighs with knees softly bent. Push your hips straight back while sliding the dumbbells down close to your shins until your torso is near parallel, then drive your hips forward to stand."
+    },
+    {
+      "name": "Kettlebell Deadlift",
+      "how_to_do": "Stand with a kettlebell centered between your ankles and feet shoulder-width apart. Hinge your hips back, grip the handle with straight arms and a flat back, brace your core, and stand tall by driving through your heels."
+    },
+    {
+      "name": "Reverse Lunge",
+      "how_to_do": "Stand tall with feet hip-width apart. Step one foot backward and lower both knees until they form 90-degree angles, then push through your front heel to return to the starting position."
+    },
+    {
+      "name": "Deficit Reverse Lunge",
+      "how_to_do": "Stand on a 2–4 inch weight plate or low step. Step backward off the elevation and lower your back knee below the level of your front foot for a deeper hip and glute stretch, then drive back up."
+    },
+    {
+      "name": "Kettlebell Swing",
+      "how_to_do": "Stand slightly wider than shoulder-width with a kettlebell held in both hands. Hinge at the hips to hike the bell back between your thighs, then snap your hips forward explosively to float the bell to chest height."
+    },
+    {
+      "name": "Ab-Wheel Rollout (Knees)",
+      "how_to_do": "Kneel on a padded mat holding an ab wheel directly beneath your shoulders. Brace your abs and glutes, slowly roll the wheel forward as far as you can without letting your lower back arch, then pull back to the start."
+    },
+    {
+      "name": "Ab-Wheel Rollout (Standing/Weighted)",
+      "how_to_do": "Start from a standing pike position (or kneeling with a weighted vest) holding the ab wheel. Roll all the way out until your body is suspended straight just above the floor, then contract your lats and abs to pull back up."
+    },
+    {
+      "name": "Hanging Knee Raise",
+      "how_to_do": "Hang from a pull-up bar with an overhand shoulder-width grip and engaged shoulders. Curl your pelvis upward and pull your knees toward your chest without swinging, then lower slowly."
+    },
+    {
+      "name": "Hanging Leg Raise",
+      "how_to_do": "Hang steadily from a pull-up bar with straight legs. Raise your legs smoothly up until they are parallel to the floor (or higher) by flexing your abs and hip flexors, then lower with control."
+    },
+    {
+      "name": "Hanging Toes-to-Bar",
+      "how_to_do": "Hang from a pull-up bar with a firm grip. Brace your core and sweep your straight legs all the way up until your toes touch the bar between your hands, then lower under control."
+    },
+    {
+      "name": "Bear Crawl Hold",
+      "how_to_do": "Start on hands and knees with wrists under shoulders and knees under hips. Tuck your toes and lift your knees just 1–2 inches off the floor while keeping your spine completely flat, holding for time."
+    },
+    {
+      "name": "Barbell Bench Press",
+      "how_to_do": "Lie flat on a bench with eyes under the bar, feet planted, and shoulder blades pinched together. Unrack the bar, lower it under control to your mid-chest with elbows tucked at 45 degrees, and press back up to lockout."
+    },
+    {
+      "name": "Incline Barbell Bench Press",
+      "how_to_do": "Lie on a 30–45 degree incline bench with hands slightly wider than shoulder-width on the barbell. Lower the bar smoothly to your upper chest just below the collarbone, then drive it straight back up."
+    },
+    {
+      "name": "Close-Grip Bench Press",
+      "how_to_do": "Lie on a flat bench and grip the barbell roughly shoulder-width apart. Lower the bar to your lower chest while keeping your elbows tucked close to your ribs, then press up focusing on tricep lockout."
+    },
+    {
+      "name": "Barbell Bent-Over Row",
+      "how_to_do": "Hold a barbell with an overhand grip, hinge at your hips until your torso is at a 45-degree angle with a flat back, and pull the bar into your lower ribs. Lower under control without jerking your torso."
+    },
+    {
+      "name": "Standing Barbell Overhead Press",
+      "how_to_do": "Unrack a barbell at shoulder height with hands just outside your shoulders. Brace your abs and glutes, tuck your chin slightly, and press the bar vertically overhead until locked out over your mid-foot."
+    },
+    {
+      "name": "Seated Barbell Overhead Press",
+      "how_to_do": "Sit upright on a vertical back-supported bench and unrack the barbell at clavicle level. Press the bar straight overhead until arms are locked out, then lower smoothly to your upper chest."
+    },
+    {
+      "name": "Dip Machine",
+      "how_to_do": "Sit upright in the seated dip machine, grip the handles at your sides, and press downward until your elbows are extended while keeping your shoulders down away from your ears."
+    },
+    {
+      "name": "Weighted Dips",
+      "how_to_do": "Attach weight via a dip belt, support yourself on parallel dip bars with straight arms, and lean slightly forward. Lower yourself until your upper arms are parallel to the floor, then press back up to lockout."
+    },
+    {
+      "name": "EZ-Bar Skullcrushers",
+      "how_to_do": "Lie on a flat bench holding an EZ-curl bar with arms extended above your shoulders. Bend only at the elbows to lower the bar toward your forehead or just behind your head, then extend back up."
+    },
+    {
+      "name": "EZ-Bar Bicep Curl",
+      "how_to_do": "Stand tall holding an EZ-curl bar with an underhand grip on the angled inner curves. Keep your elbows pinned at your sides as you curl the bar up to chest height, squeeze, and lower slowly."
+    },
+    {
+      "name": "Heavy Barbell Curl",
+      "how_to_do": "Grip a straight barbell shoulder-width apart with palms facing up. Brace your core to minimize body sway, curl the barbell up toward your shoulders, and lower on a 3-second count."
+    },
+    {
+      "name": "Copenhagen Plank",
+      "how_to_do": "Lie on your side propped on your forearm with your top leg resting on a bench (knee on bench for short lever, ankle on bench for full lever). Lift your hips and bottom leg off the ground to hold a straight side plank."
+    },
+    {
+      "name": "Hip Airplane",
+      "how_to_do": "Balance on one leg and hinge forward until your torso and lifted back leg are parallel to the floor. Slowly rotate your pelvis open toward the ceiling and then closed toward the floor while maintaining balance."
+    },
+    {
+      "name": "Barbell Back Squat",
+      "how_to_do": "Rest a barbell across your upper traps, unrack with feet shoulder-width apart, and take a deep breath into your brace. Sit back and down until your hip crease drops below your knees, then drive straight up."
+    },
+    {
+      "name": "Barbell Front Squat",
+      "how_to_do": "Rest the barbell across the front of your shoulders with elbows held high and torso upright. Descend into a deep squat while keeping your elbows pointed forward, then drive back to standing."
+    },
+    {
+      "name": "Hack Squat",
+      "how_to_do": "Position your shoulders under the hack squat pads with your back flat against the sled and feet shoulder-width apart. Release the safeties, squat down to full depth, and press up through your whole foot."
+    },
+    {
+      "name": "Barbell Romanian Deadlift",
+      "how_to_do": "Stand holding a barbell at hip height with a pronated grip and knees slightly bent. Push your hips backward while keeping the bar dragging lightly along your thighs and shins until you feel a strong hamstring stretch, then drive hips forward."
+    },
+    {
+      "name": "Trap-Bar Deadlift",
+      "how_to_do": "Step inside a hex/trap bar with feet hip-width apart. Hinge your hips back, grip the handles firmly, flatten your back, and push the floor away to stand tall with chest up."
+    },
+    {
+      "name": "Barbell Hip Thrust",
+      "how_to_do": "Sit on the floor with your upper back against a padded bench and a padded barbell rolled over your hip crease. Plant your feet shoulder-width apart, drive your hips up until fully extended, pause, and lower with control."
+    },
+    {
+      "name": "Dumbbell Stiff-Leg Deadlift",
+      "how_to_do": "Hold dumbbells in front of your thighs with knees almost completely straight (just unlocked). Hinge forward at the hips with a neutral spine until your torso is parallel to the floor, then pull back up using your hamstrings."
+    },
+    {
+      "name": "Bulgarian Split Squat",
+      "how_to_do": "Stand two feet in front of a bench and place the top of one foot behind you on the bench pad. Lower your back knee straight down until your front thigh is parallel to the ground, then drive through your front heel."
+    },
+    {
+      "name": "Walking Dumbbell Lunge",
+      "how_to_do": "Hold dumbbells at your sides and take a controlled forward step. Lower your back knee toward the floor, then push off your front foot to step directly into the next lunge."
+    },
+    {
+      "name": "Single-Leg Dumbbell RDL",
+      "how_to_do": "Hold a dumbbell in one or both hands while standing on one leg. Hinge forward at the hip while extending your free leg straight behind you for balance, then return upright by squeezing your standing glute."
+    },
+    {
+      "name": "Sliding Leg Curl",
+      "how_to_do": "Lie on your back with your heels on furniture sliders or a towel on a smooth floor and hips bridged up. Slowly slide your heels out until legs are nearly straight, then pull them back toward your glutes."
+    },
+    {
+      "name": "Cable Woodchopper",
+      "how_to_do": "Stand sideways to a high or low cable pulley holding the handle with both hands. Rotate your torso smoothly across your body by pivoting your back foot and bracing your abs, then return with control."
+    },
+    {
+      "name": "Weighted Sit-Up",
+      "how_to_do": "Lie on your back with knees bent, holding a weight plate or dumbbell against your chest. Brace your abs and curl your torso all the way up to your knees, then lower vertebrae by vertebrae."
+    },
+    {
+      "name": "Captain's Chair Leg Raise",
+      "how_to_do": "Support yourself on the armrests of a captain's chair with your lower back pressed firmly against the back pad. Lift your knees or straight legs up to hip height without swinging, then lower slowly."
+    },
+    {
+      "name": "Medicine Ball Chest Pass",
+      "how_to_do": "Stand facing a concrete wall or partner holding a medicine ball at chest level. Explode forward by pushing the ball hard off your chest as fast as possible, catch the rebound, and reset."
+    },
+    {
+      "name": "Banded Y-T-W Raises",
+      "how_to_do": "Anchor a light resistance band at waist height and hold the ends with straight arms. Pull the band upward into a Y shape, then straight out into a T shape, and finally into a W shape with bent elbows."
+    },
+    {
+      "name": "Weighted Pull-Ups",
+      "how_to_do": "Attach weight to a dip belt and grip a pull-up bar slightly wider than shoulder-width. Start from a dead hang, pull your chest toward the bar until your chin clears it, and lower under control."
+    },
+    {
+      "name": "Weighted Chin-Ups",
+      "how_to_do": "Hang from a pull-up bar with a shoulder-width underhand (supinated) grip and added weight on a belt. Pull yourself upward until your chin passes the bar while squeezing your lats and biceps."
+    },
+    {
+      "name": "Pendlay Barbell Row",
+      "how_to_do": "Set a barbell on the floor and hinge forward until your torso is completely parallel to the ground. Explosively row the bar from the floor to your lower chest, then return it completely to the floor before the next rep."
+    },
+    {
+      "name": "Heavy T-Bar Row",
+      "how_to_do": "Straddle a landmine or T-bar row platform with knees bent and back flat at a 45-degree angle. Pull the handles tightly into your sternum, squeeze your upper back, and lower with control."
+    },
+    {
+      "name": "Arnold Press",
+      "how_to_do": "Sit or stand holding dumbbells in front of your shoulders with palms facing you. As you press the weights overhead, rotate your wrists so your palms face forward at the top, then reverse on the way down."
+    },
+    {
+      "name": "Landmine Press",
+      "how_to_do": "Stand or half-kneel holding the end of a barbell anchored in a landmine attachment at shoulder height. Press the barbell upward and forward at an angle until your arm is straight, then lower slowly."
+    },
+    {
+      "name": "Meadows Row",
+      "how_to_do": "Stand perpendicular to the end of a landmine barbell with a staggered stance and your forearm resting on your front thigh. Grip the thick sleeve of the barbell overhand and row your elbow high toward the ceiling."
+    },
+    {
+      "name": "Straight-Arm Cable Pulldown",
+      "how_to_do": "Stand facing a high cable pulley holding a straight bar with arms extended and torso hinged slightly forward. Keep your elbows nearly locked and sweep the bar down in an arc to your thighs using your lats."
+    },
+    {
+      "name": "Upright Row",
+      "how_to_do": "Hold a barbell or dumbbells in front of your thighs with a shoulder-width grip. Pull the weight vertically up along your body by driving your elbows out and up to shoulder height, then lower slowly."
+    },
+    {
+      "name": "Cable Rear Delt Cross",
+      "how_to_do": "Stand between two high cable pulleys and grab the left cable with your right hand and right cable with your left hand. Sweep your arms backward and outward until aligned with your body."
+    },
+    {
+      "name": "Incline Dumbbell Curl",
+      "how_to_do": "Sit back on a 45-degree incline bench with your arms hanging straight down behind your torso. Curl the dumbbells upward without swinging your elbows forward, then lower into a deep bicep stretch."
+    },
+    {
+      "name": "Preacher Curl",
+      "how_to_do": "Sit at a preacher bench with the backs of your upper arms pressed firmly against the angled pad. Curl an EZ-bar or dumbbell upward to full contraction, then lower slowly without hyperextending your elbows."
+    },
+    {
+      "name": "Cable Hammer Curl",
+      "how_to_do": "Attach a rope to a low cable pulley and hold the ends with palms facing each other. Keep your elbows pinned at your sides as you curl your thumbs toward your shoulders, then lower with control."
+    },
+    {
+      "name": "Box Jumps",
+      "how_to_do": "Stand facing a sturdy plyo box with feet shoulder-width apart. Swing your arms back, dip into a quarter squat, and explode upward onto the box, landing softly with both feet flat and standing tall before stepping down."
+    },
+    {
+      "name": "Depth Jump",
+      "how_to_do": "Stand on a low box (12–18 inches), step off so both feet land simultaneously on the floor, and immediately rebound upward as high as possible with minimal ground contact time."
+    },
+    {
+      "name": "Broad Jump",
+      "how_to_do": "Stand with feet shoulder-width apart, hinge your hips back while swinging your arms behind you, and leap forward horizontally as far as possible. Land softly in an athletic half-squat."
+    },
+    {
+      "name": "Conventional Deadlift",
+      "how_to_do": "Stand with feet hip-width apart and the barbell over your mid-foot. Hinge down to grip the bar just outside your legs, pull slack out of the bar with a flat back, and drive your feet through the floor to stand tall."
+    },
+    {
+      "name": "Sumo Deadlift",
+      "how_to_do": "Take a wide stance with toes pointed out at 45 degrees and grip the barbell inside your knees. Drop your hips, keep your chest proud, push your knees outward, and drive straight up to lockout."
+    },
+    {
+      "name": "Cyclist Squat",
+      "how_to_do": "Stand with feet narrow (hip-width or closer) and heels elevated on a wedge or weight plates. Squat all the way down with an upright torso so your knees travel far forward, emphasizing the quadriceps."
+    },
+    {
+      "name": "Barbell Good Morning",
+      "how_to_do": "Place a barbell across your upper back as in a squat and stand shoulder-width apart with soft knees. Hinge at the hips by pushing your glutes straight back until your torso is near horizontal, then return upright."
+    },
+    {
+      "name": "Single-Leg Landmine RDL",
+      "how_to_do": "Stand next to the weighted sleeve of a landmine barbell, grab the end with your inside hand, and balance on the same-side leg. Hinge forward at the hip while extending your free leg back, then drive up."
+    },
+    {
+      "name": "Glute-Ham Raise",
+      "how_to_do": "Lock your ankles into a GHD machine with your knees resting just behind the main pad. Lower your torso down until horizontal with a straight spine, then curl yourself back up using your hamstrings and glutes."
+    },
+    {
+      "name": "Sissy Squat",
+      "how_to_do": "Hold a sturdy post or rack for balance, rise onto the balls of your feet, and lean your torso backward while bending your knees forward toward the floor. Push through your toes to extend back up."
+    },
+    {
+      "name": "Nordic Hamstring Curl",
+      "how_to_do": "Kneel on a padded mat with your ankles secured under a loaded barbell or partner's hands. Keep your hips extended and lower your torso toward the floor as slowly as possible, catching yourself with your hands and pushing back up."
+    },
+    {
+      "name": "Heavy Farmer's Carry",
+      "how_to_do": "Pick up heavy dumbbells or farmer's walk handles at your sides, stand tall with shoulders pulled back and core braced, and walk briskly in a straight line with controlled steps."
+    },
+    {
+      "name": "Suitcase Carry",
+      "how_to_do": "Hold a single heavy dumbbell or kettlebell in one hand at your side while keeping your torso completely vertical without leaning. Walk steadily for distance, then switch hands."
+    },
+    {
+      "name": "Zercher Carry",
+      "how_to_do": "Cradle a barbell in the crooks of your bent elbows against your torso with hands clasped together. Stand tall with an engaged core and walk steadily forward."
+    },
+    {
+      "name": "Overhead Kettlebell Carry",
+      "how_to_do": "Press one or two kettlebells straight overhead with biceps aligned near your ears and ribs tucked down. Walk slowly with tight abs and locked elbows."
+    },
+    {
+      "name": "Trap-Bar Carry",
+      "how_to_do": "Stand inside a loaded trap bar, deadlift it to standing with a neutral spine, and walk forward with brisk, controlled steps while keeping shoulders level."
+    },
+    {
+      "name": "Medicine Ball Rotational Slam",
+      "how_to_do": "Stand perpendicular to a wall or floor mat holding a slam ball. Pivot your back foot, rotate your torso, and slam the ball explosively into the ground or wall, catching it on the bounce."
+    },
+    {
+      "name": "Heavy Kettlebell Halo",
+      "how_to_do": "Hold a kettlebell upside down by the horns at chest height. Slowly circle the kettlebell around your head close to your ears while keeping your ribs down and neck still, then reverse direction."
+    },
+    {
+      "name": "Push Press",
+      "how_to_do": "Hold a barbell at shoulder height, dip your knees slightly while keeping your torso upright, and drive explosively through your legs to propel the bar overhead to full lockout."
+    },
+    {
+      "name": "Heavy Rack Pull",
+      "how_to_do": "Set a barbell on squat rack safety pins just below knee height. Hinge down to grip the bar, brace your lats and core hard, and pull to standing lockout."
+    },
+    {
+      "name": "Cable Y-Raise",
+      "how_to_do": "Stand facing a low cable pulley holding crossed handles. Raise your arms upward and outward at a 45-degree angle to form a Y shape overhead, focusing on lower traps and side delts."
+    },
+    {
+      "name": "Prone Trap-3 Raise",
+      "how_to_do": "Lie face down on an incline bench holding a light dumbbell in one hand. Raise your straight arm forward and upward at a 45-degree angle with thumb pointing up, squeezing your lower trapezius."
+    },
+    {
+      "name": "Barbell Shrug",
+      "how_to_do": "Stand holding a barbell in front of your thighs with straight arms. Elevate your shoulders straight upward toward your ears, pause for 1 second at the top, and lower slowly."
+    },
+    {
+      "name": "JM Press",
+      "how_to_do": "Lie on a flat bench with a shoulder-width grip on the barbell. Lower the bar toward your chin/neck by bending your elbows forward while keeping upper arms angled, then press explosively back up."
+    },
+    {
+      "name": "Banded Hip Distraction",
+      "how_to_do": "Loop a heavy resistance band around a low rack post and step one leg into it high up in your hip crease. Step back to create tension, drop into a half-kneeling lunge, and gently rock your hips to mobilize the joint."
+    },
+    {
+      "name": "Weighted Plank",
+      "how_to_do": "Assume a forearm plank position and have a partner place a weight plate across your mid-to-upper back. Squeeze your glutes, quads, and abs to maintain a rigid straight line for the prescribed duration."
+    },
+    {
+      "name": "Heavy Cable Crunch",
+      "how_to_do": "Kneel facing a high cable pulley with a rope attachment held beside your temples. Flex your spine downward by curling your ribs toward your pelvis without sitting your hips back, then return slowly."
+    },
+    {
+      "name": "Tibialis Raise",
+      "how_to_do": "Lean your upper back against a wall with your feet walked out 12–18 inches in front of you. Keep your knees straight and pull your toes upward toward your shins as high as possible, pause, and lower."
+    },
+    {
+      "name": "Marching in Place with Arm Swings",
+      "how_to_do": "Stand tall with core engaged and lift your knees alternately to hip height in a rhythmic march while swinging your opposite arms naturally at 90 degrees to gently elevate your heart rate."
+    },
+    {
+      "name": "Standing Side Steps",
+      "how_to_do": "Stand with knees slightly bent and step your right foot out to the side, bringing your left foot to meet it, then immediately step left. Maintain a steady, brisk rhythm and swing your arms for momentum."
+    },
+    {
+      "name": "Brisk Outdoor Walking",
+      "how_to_do": "Walk on flat terrain at a purposeful pace faster than a casual stroll—fast enough to raise your breathing rate while still allowing you to speak in full sentences (RPE 5–6)."
+    },
+    {
+      "name": "Indoor Step-Touch & Low-Knee Marching Circuit",
+      "how_to_do": "Alternate 60 seconds of rhythmic side-to-side step-touches with 60 seconds of brisk low-knee marching in place, keeping your posture tall and arms pumping continuously."
+    },
+    {
+      "name": "Standing Calf & Hip Flexor Stretches",
+      "how_to_do": "Take a split stance facing a wall, press your back heel flat into the floor to stretch your calf for 30 seconds, then tuck your pelvis forward to feel a gentle stretch in the front of your back hip before switching sides."
+    },
+    {
+      "name": "High-Knee Marches",
+      "how_to_do": "Stand tall and drive one knee up above hip level while bringing the opposite hand forward, alternating legs smoothly at a brisk tempo without leaning backward."
+    },
+    {
+      "name": "Arm Circles",
+      "how_to_do": "Stand with feet shoulder-width apart and extend both arms straight out to the sides at shoulder height. Draw small controlled circles forward for 30 seconds, then gradually widen the circles and reverse direction."
+    },
+    {
+      "name": "Power Walking",
+      "how_to_do": "Walk at maximum walking speed by taking quick, shorter strides, rolling from heel to toe, and driving your bent arms vigorously forward and back to push your heart rate into Zone 2."
+    },
+    {
+      "name": "Shadowboxing",
+      "how_to_do": "Adopt a staggered boxer's stance with hands guarding your chin and knees soft. Throw fluid combinations of jabs, crosses, hooks, and uppercuts while staying light on the balls of your feet and rotating your core."
+    },
+    {
+      "name": "Low-Impact Jumping Jacks (Step-Jacks)",
+      "how_to_do": "Stand with feet together and arms at your sides. Step your right foot out to the side while raising both arms overhead, return to center, and immediately repeat stepping out to the left without jumping."
+    },
+    {
+      "name": "Jumping Jacks",
+      "how_to_do": "Start standing with feet together and arms at your sides. Jump your feet out wider than shoulder-width while sweeping your arms overhead, then immediately jump back to the starting position in a continuous rhythm."
+    },
+    {
+      "name": "Light Jogging in Place",
+      "how_to_do": "Bounce lightly from the ball of one foot to the other in place while keeping your shoulders relaxed, elbows bent at 90 degrees, and knees lifting softly to warm up the lower body."
+    },
+    {
+      "name": "Butt Kicks",
+      "how_to_do": "Jog in place or forward while rapidly flicking your heels upward toward your glutes on each stride, keeping your thighs vertical and pumping your arms."
+    },
+    {
+      "name": "Inchworms",
+      "how_to_do": "Stand tall, hinge at the hips to place your hands on the floor with straight legs, walk your hands forward into a high plank position, pause briefly, and walk your hands back to your feet to stand."
+    },
+    {
+      "name": "Continuous Steady-State Jogging",
+      "how_to_do": "Run outdoors or on a track at an even, sustainable tempo pace (RPE 7) where breathing is rhythmic and deep, maintaining upright posture and quick mid-foot strikes."
+    },
+    {
+      "name": "Fast Stair / Hill Walking",
+      "how_to_do": "Climb a flight of stairs or a steep hill continuously at a brisk, unbroken stride, leaning slightly forward from the ankles and driving through your glutes and calves."
+    },
+    {
+      "name": "High Knees",
+      "how_to_do": "Sprint in place by driving your knees rapidly upward to waist height on every step while staying on the balls of your feet and pumping your arms fast."
+    },
+    {
+      "name": "Mountain Climbers",
+      "how_to_do": "Start in a high push-up plank with hands directly under shoulders. Rapidly drive one knee toward your chest and switch legs mid-air in a running motion while keeping your hips low and back flat."
+    },
+    {
+      "name": "Bodyweight Squat-to-Calf Raise",
+      "how_to_do": "Perform a full bodyweight squat, and as you stand up explosively, rise all the way onto your tiptoes at the top of the movement before immediately dropping into the next squat."
+    },
+    {
+      "name": "A-Skips",
+      "how_to_do": "Skip forward rhythmically by driving one knee high toward your chest while striking the ball of your foot directly beneath your hips, coordinating opposite arm swings."
+    },
+    {
+      "name": "Lateral Shuffles",
+      "how_to_do": "Drop into an athletic quarter-squat stance with chest up. Push off your trailing foot to shuffle rapidly sideways without crossing your feet, then reverse direction."
+    },
+    {
+      "name": "World's Greatest Stretch",
+      "how_to_do": "Step forward into a deep lunge, place your opposite hand on the floor inside your front foot, rotate your inside elbow down toward your ankle, and then reach that arm straight up toward the ceiling while twisting your upper back."
+    },
+    {
+      "name": "Threshold Tempo Run",
+      "how_to_do": "Run at a comfortably hard, sustained race pace (RPE 8) for 3-minute intervals where you can only speak a word or two at a time, followed by 90 seconds of brisk recovery walking."
+    },
+    {
+      "name": "Burpees",
+      "how_to_do": "From standing, squat down and place your hands on the floor, jump your feet back into a plank, lower your chest to the ground, jump your feet back up to your hands, and leap vertically with arms overhead."
+    },
+    {
+      "name": "Skater Jumps (Lateral Bounds)",
+      "how_to_do": "Leap sideways off your right foot to land softly on your left foot while sweeping your right leg behind you for balance, then immediately bound back to the right in a speed-skater rhythm."
+    },
+    {
+      "name": "Plank Jacks",
+      "how_to_do": "Hold a strong high plank or forearm plank with shoulders over wrists/elbows. Jump both feet outward wide and immediately jump them back together while keeping your core braced and hips steady."
+    },
+    {
+      "name": "90/90 Hip Stretch & Box Breathing",
+      "how_to_do": "Sit on the floor with both knees bent at 90 degrees—one leg in front and one to the side—and hinge gently over your front shin. Practice slow 4-second inhales, 4-second holds, 4-second exhales, and 4-second pauses."
+    },
+    {
+      "name": "Carioca Drills (Grapevine)",
+      "how_to_do": "Move laterally by stepping your trailing foot behind your lead foot, stepping out with your lead foot, and then crossing your trailing foot in front while rotating your hips smoothly."
+    },
+    {
+      "name": "Bounding Strides",
+      "how_to_do": "Run forward using exaggerated, powerful strides that maximize hang time and horizontal distance with each push-off, landing softly on the mid-foot."
+    },
+    {
+      "name": "All-Out Outdoor / Hill Sprints",
+      "how_to_do": "Sprint at 90–95% maximum effort (RPE 9) on flat ground or up a moderate hill for 45 seconds with powerful arm drive and forward lean, followed by 75 seconds of slow walk-back recovery."
+    },
+    {
+      "name": "Jump Squats",
+      "how_to_do": "Lower into a standard bodyweight squat, then explode upward off the floor into a vertical jump. Land softly with bent knees and immediately transition into the next squat."
+    },
+    {
+      "name": "Chest-to-Floor Burpees",
+      "how_to_do": "Drop rapidly from standing into a plank, lower your entire chest and thighs flat onto the floor, press back up explosively, snap your feet forward, and jump vertically clapping hands overhead."
+    },
+    {
+      "name": "Sprint-in-Place High Knees",
+      "how_to_do": "Perform maximum-speed high knees in place for 30 seconds, driving your knees above hip height as fast as possible while pumping your elbows vigorously."
+    },
+    {
+      "name": "Bear Crawl Forward/Backward",
+      "how_to_do": "Start on all fours with knees hovering 1 inch off the floor and back completely flat. Crawl forward by moving your right hand and left foot simultaneously, then reverse backward for the same distance."
+    }
+  ]
+}
