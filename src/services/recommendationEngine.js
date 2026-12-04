@@ -1,5 +1,11 @@
 const library = require("../data/exercise_library.json");
 const { TIERS, STRENGTH, ENDURANCE, INJURY } = require("./workoutSkeletons");
+const crypto = require("node:crypto");
+const repdb = require("../data/repdb_strength.json").exercises.filter(
+  (x) =>
+    (x.is_bodyweight === true || x.is_bodyweight === "true") &&
+    x.category === "strength",
+);
 const catalog = new Map(
   library.exercises.map((e) => [e.name.toLowerCase(), e]),
 );
@@ -29,7 +35,20 @@ function getMealRestriction(meals, now) {
   let latest = null;
   for (const meal of meals) {
     const calories = Number(meal.totals?.calories || 0);
-    const hours = calories <= 200 ? 1 : calories <= 500 ? 2 : 3;
+    const hours =
+      calories <= 100
+        ? 0
+        : calories <= 200
+          ? 0.25
+          : calories <= 300
+            ? 0.75
+            : calories <= 500
+              ? 1.5
+              : calories <= 600
+                ? 2
+                : calories <= 800
+                  ? 3
+                  : 4;
     const until = new Date(meal.loggedAt).getTime() + hours * 3600000;
     if (Number.isFinite(until) && until > now.getTime())
       latest = Math.max(latest || 0, until);
@@ -51,6 +70,70 @@ function exerciseFromSlot(names, index, template, endurance = false) {
     effortLevel: `${template.intensity || 1}`,
     targetRpe: template.rpe,
   };
+}
+function strengthExercises(user, level, region, now, tier) {
+  const prescription = STRENGTH[level];
+
+  const parts =
+    region === "upper"
+      ? ["chest", "back", "shoulders", "upper_arms", "lower_arms"]
+      : ["upper_legs", "lower_legs"];
+
+  const seed = `${user._id || user.id || user.email}:${dayKey(now)}:${level}:${region}`;
+
+  const rank = (exercise) =>
+    crypto.createHash("sha256").update(`${seed}:${exercise.id}`).digest("hex");
+
+  const sorted = (items) =>
+    [...items].sort((a, b) => rank(a).localeCompare(rank(b)));
+
+  const selected = [];
+
+  for (const difficulty of ["beginner", "intermediate", "advanced"]) {
+    const pool = sorted(
+      repdb.filter(
+        (exercise) =>
+          parts.includes(exercise.body_part) &&
+          exercise.difficulty === difficulty,
+      ),
+    );
+
+    if (pool.length < prescription[difficulty]) {
+      throw new Error(`Insufficient ${region} ${difficulty} exercises`);
+    }
+
+    selected.push(...pool.slice(0, prescription[difficulty]));
+  }
+
+  return sorted(selected).map((exercise) => ({
+    id: exercise.id,
+    name: exercise.name_en,
+    category: "Strength",
+    difficulty: exercise.difficulty,
+    forceType: exercise.force_type,
+    description: exercise.description_en,
+    instructions: Array.isArray(exercise.instructions_en)
+      ? exercise.instructions_en
+      : typeof exercise.instructions_en === "string"
+        ? exercise.instructions_en.split(" | ").filter(Boolean)
+        : [],
+    images: [
+      ["Start", exercise.images?.flat?.start],
+      ["Peak", exercise.images?.flat?.peak],
+      ["Illustration", exercise.images?.flat?.main],
+    ]
+      .filter(([, path]) => path)
+      .map(([label, path]) => ({
+        label,
+        path,
+      })),
+    sets: prescription.sets,
+    reps: prescription.reps,
+    durationMinutes: null,
+    restSeconds: tier.restSeconds,
+    effortLevel: String(tier.intensity),
+    targetRpe: tier.rpe,
+  }));
 }
 function generatePersonalizedWorkout({
   user,
@@ -136,23 +219,24 @@ function generatePersonalizedWorkout({
   const nextStrength =
     strengthHistory[0]?.workoutType === "upper" ? "lower" : "upper";
   // Prioritize endurance if below quota and last workout was not endurance.
+
   const endurance =
     enduranceDone < enduranceTarget &&
     latest?.workoutType !== "endurance" &&
-    (thisWeek.length === 0 || thisWeek.length % 2 === 1);
+    (thisWeek.length === 0 || thisWeek.length % 2 === 1); 
   const workoutType = endurance ? "endurance" : nextStrength;
-  const slots = endurance ? ENDURANCE[level] : STRENGTH[level][workoutType];
-  const count = endurance ? tier.enduranceCount : tier.strengthCount;
-  const exercises = slots
-    .slice(0, count)
-    .map((names, i) =>
-      exerciseFromSlot(
-        names,
-        (history.length + i) % names.length,
-        tier,
-        endurance,
-      ),
-    );
+  const exercises = endurance
+    ? ENDURANCE[level]
+        .slice(0, tier.enduranceCount)
+        .map((names, i) =>
+          exerciseFromSlot(
+            names,
+            (history.length + i) % names.length,
+            tier,
+            true,
+          ),
+        )
+    : strengthExercises(user, level, workoutType, now, tier);
   return {
     title: `${tier.label} · ${workoutType === "endurance" ? "Endurance" : workoutType === "upper" ? "Upper body" : "Lower body"}`,
     workoutType,
@@ -165,6 +249,12 @@ function generatePersonalizedWorkout({
     canStartWorkout: true,
     enduranceSessionsThisWeek: enduranceDone,
     enduranceTarget,
+    ...(!endurance
+      ? {
+          sets: STRENGTH[level].sets,
+          reps: STRENGTH[level].reps,
+        }
+      : {}),
   };
 }
 module.exports = { generatePersonalizedWorkout };

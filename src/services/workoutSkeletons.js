@@ -10,20 +10,40 @@ const TIERS = {
 };
 const STRENGTH = {
   1: {
-    upper:[['Wall Angels','Dead Bug'],['Wall Push-Up','Incline Push-Up'],['Seated Resistance Band Row','Resistance Band Pulldown'],['Seated Band External Rotation','Band Pull-Apart']],
-    lower:[['Standing Hip Circles','Dead Bug'],['Sit-to-Stand (Box Squat)','Bodyweight Squat'],['Glute Bridge','Hip Hinge with Dowel'],['Standing Calf Raise','Clamshells']] },
+    sets: 2,
+    reps: 8,
+    beginner: 5,
+    intermediate: 0,
+    advanced: 0,
+  },
   2: {
-    upper:[['Dead Bug','Forearm Plank'],['Incline Push-Up','Kneeling Push-Up'],['Seated Resistance Band Row','Inverted Row'],['Band Pull-Apart','Seated Dumbbell Lateral Raise']],
-    lower:[['Glute Bridge','Dead Bug'],['Goblet Squat','Bodyweight Squat'],['Dumbbell Romanian Deadlift (RDL)','Hip Hinge with Dowel'],['Low Step-Up','Reverse Lunge']] },
+    sets: 2,
+    reps: 8,
+    beginner: 3,
+    intermediate: 2,
+    advanced: 0,
+  },
   3: {
-    upper:[['Dead Bug','Forearm Plank'],['Flat Dumbbell Bench Press','Push-Up'],['Lat Pulldown','Seated Cable Row'],['Seated Dumbbell Overhead Press','Landmine Press'],['Cable Face Pull','Hammer Curls']],
-    lower:[['Dead Bug','Side Plank'],['Goblet Squat','Leg Press'],['Dumbbell Romanian Deadlift (RDL)','Kettlebell Deadlift'],['Reverse Lunge','Split Squat'],['Seated Leg Curl','Standing Calf Raise']] },
+    sets: 2,
+    reps: 8,
+    beginner: 0,
+    intermediate: 5,
+    advanced: 0,
+  },
   4: {
-    upper:[['Forearm Plank','Dead Bug'],['Barbell Bench Press','Incline Dumbbell Bench Press'],['Weighted Pull-Ups','Lat Pulldown'],['Standing Dumbbell Overhead Press','Arnold Press'],['Chest-Supported Row','Seated Cable Row'],['Cable Tricep Pushdown','Cable Face Pull']],
-    lower:[['Side Plank','Dead Bug'],['Barbell Back Squat','Hack Squat'],['Barbell Romanian Deadlift','Trap-Bar Deadlift'],['Bulgarian Split Squat','Walking Dumbbell Lunge'],['Seated Leg Curl','Glute-Ham Raise'],['Standing Calf Raise','Leg Press Calf Raise']] },
+    sets: 3,
+    reps: 10,
+    beginner: 0,
+    intermediate: 3,
+    advanced: 2,
+  },
   5: {
-    upper:[['Weighted Plank','Hanging Leg Raise'],['Barbell Bench Press','Incline Barbell Bench Press'],['Weighted Pull-Ups','Weighted Chin-Ups'],['Standing Barbell Overhead Press','Push Press'],['Pendlay Barbell Row','Heavy T-Bar Row'],['Weighted Dips','EZ-Bar Skullcrushers']],
-    lower:[['Weighted Plank','Hanging Knee Raise'],['Barbell Back Squat','Barbell Front Squat'],['Conventional Deadlift','Trap-Bar Deadlift'],['Bulgarian Split Squat','Walking Dumbbell Lunge'],['Nordic Hamstring Curl','Glute-Ham Raise'],['Standing Calf Raise','Seated Calf Raise']] }
+    sets: 3,
+    reps: 10,
+    beginner: 0,
+    intermediate: 1,
+    advanced: 4,
+  },
 };
 const ENDURANCE = {
   1:[['Marching in Place with Arm Swings','Indoor Step-Touch & Low-Knee Marching Circuit'],['Standing Side Steps','Brisk Outdoor Walking'],['Standing Calf & Hip Flexor Stretches','Arm Circles']],

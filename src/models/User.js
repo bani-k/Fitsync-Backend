@@ -47,7 +47,15 @@ const userSchema = new mongoose.Schema(
       type: Number,
       default: 0,
     },
-    age: Number,
+    age: {
+      type: Number,
+      min: [13, "Minimum age is 13 years."],
+      max: [60, "Maximum age is 60 years."],
+      validate: {
+        validator: Number.isInteger,
+        message: "Age must be a whole number.",
+      },
+    },
     sex: { type: String, enum: ["male", "female"] },
     heightCm: Number,
     weightKg: Number,

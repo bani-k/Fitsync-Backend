@@ -10,7 +10,16 @@ const {
 const { evaluateProgression } = require("../services/progressionService");
 const publicUser = require("../services/publicUser");
 const { dayKey } = require("../services/workoutDay");
-const known = new Map(library.exercises.map((x) => [x.name.toLowerCase(), x]));
+const repdb = require("../data/repdb_strength.json").exercises.filter(
+  (x) =>
+    (x.is_bodyweight === true || x.is_bodyweight === "true") &&
+    x.category === "strength",
+);
+
+const known = new Map([
+  ...library.exercises.map((x) => [x.name.toLowerCase(), x]),
+  ...repdb.map((x) => [x.name_en.toLowerCase(), x]),
+]);
 router.get("/exercises", auth, (_req, res) =>
   res.json({
     exercises: library.exercises.map((x) => ({

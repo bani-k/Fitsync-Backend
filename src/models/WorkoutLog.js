@@ -9,6 +9,9 @@ const exerciseSchema = new mongoose.Schema(
     restSeconds: Number,
     effortLevel: String,
     targetRpe: String,
+    id: String,
+    difficulty: String,
+    forceType: String,
   },
   { _id: false },
 );
