@@ -19,7 +19,7 @@ app.use("/images", express.static(path.join(__dirname, "../images")));
 app.get("/api/health", (req, res) =>
   res.json({
     status: "ok",
-    app: "Kinetiq API",
+    app: "Fitsync API",
     database:
       mongoose.connection.readyState === 1 ? "connected" : "disconnected",
   }),
@@ -27,7 +27,6 @@ app.get("/api/health", (req, res) =>
 app.use("/api/auth", require("./routes/authRoutes"));
 app.use("/api/workouts", require("./routes/workoutRoutes"));
 app.use("/api/nutrition", require("./routes/nutritionRoutes"));
-// Sleep tracking removed from the Kinetiq workflow.
 app.use("/api/checkins", require("./routes/checkinRoutes"));
 app.use("/api/history", require("./routes/historyRoutes"));
 app.use("/api/profile", require("./routes/profileRoutes"));

@@ -42,10 +42,10 @@ router.put("/", auth, async (req, res) => {
       if (own(req.body, key)) updates[key] = req.body[key];
     if (own(updates, "name") && !String(updates.name || "").trim())
       return res.status(400).json({ message: "Name cannot be empty." });
-    if (own(updates, "age") && !validNumber(updates.age, 13, 110))
+    if (own(updates, "age") && !validNumber(updates.age, 13, 60))
       return res
         .status(400)
-        .json({ message: "Enter an age between 13 and 110." });
+        .json({ message: "Enter an age between 13 and 60." });
     if (own(updates, "heightCm") && !validNumber(updates.heightCm, 80, 250))
       return res
         .status(400)
